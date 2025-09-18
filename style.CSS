@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: white;
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+}
+
+#shifra {
+  width: 150px;
+  margin: 20px 0;
+}
+
+h1 {
+  font-size: 1.8rem;
+  color: rgb(227, 200, 200);
+  text-transform: uppercase;
+  margin: 20px 0;
+}
+
+#name {
+  color: rgb(167, 76, 185);
+  font-size: 2rem;
+}
+
+#va {
+  color: rgb(86, 195, 166);
+  font-size: 2rem;
+}
+
+#voice {
+  width: 80%;
+  max-width: 250px;
+  display: none;
+  margin: 20px auto;
+}
+
+#btn {
+  margin-top: 20px;
+  padding: 15px 25px;
+  border: none;
+  border-radius: 20px;
+  background: linear-gradient(to right, rgb(35, 191, 238), rgb(223, 36, 173));
+  color: black;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#btn:hover {
+  box-shadow: 0 0 10px rgba(57, 167, 207, 0.7);
+  transform: scale(1.05);
+  letter-spacing: 1px;
+}
+
+/* Responsive */
+@media screen and (max-width: 600px) {
+  h1, #name, #va {
+    font-size: 1.3rem;
+  }
+
+  #btn {
+    flex-direction: column;
+    padding: 10px 15px;
+  }
+}
+
+
